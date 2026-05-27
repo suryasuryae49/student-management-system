@@ -1,0 +1,30 @@
+[
+  {
+    "id": "stu-1",
+    "name": "Aarav Sharma",
+    "rollNumber": "CS-101",
+    "email": "aarav@example.com",
+    "phone": "9876543210",
+    "gender": "Male",
+    "dob": "2004-02-15",
+    "department": "Computer Science",
+    "course": "B.Tech",
+    "attendance": 88,
+    "address": "Pune, Maharashtra",
+    "createdAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "id": "stu-2",
+    "name": "Meera Iyer",
+    "rollNumber": "EC-112",
+    "email": "meera@example.com",
+    "phone": "9876501234",
+    "gender": "Female",
+    "dob": "2003-09-08",
+    "department": "Electronics",
+    "course": "B.Tech",
+    "attendance": 74,
+    "address": "Bengaluru, Karnataka",
+    "createdAt": "2026-05-27T00:00:00.000Z"
+  }
+]

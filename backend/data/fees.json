@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fee-1",
+    "studentId": "stu-1",
+    "studentName": "Aarav Sharma",
+    "rollNumber": "CS-101",
+    "amount": 45000,
+    "paidAmount": 45000,
+    "status": "Paid",
+    "method": "UPI",
+    "paymentDate": "2026-05-20",
+    "receiptNumber": "REC-1001"
+  },
+  {
+    "id": "fee-2",
+    "studentId": "stu-2",
+    "studentName": "Meera Iyer",
+    "rollNumber": "EC-112",
+    "amount": 45000,
+    "paidAmount": 15000,
+    "status": "Pending",
+    "method": "Cash",
+    "paymentDate": "2026-05-21",
+    "receiptNumber": "REC-1002"
+  }
+]

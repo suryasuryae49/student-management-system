@@ -1,0 +1,29 @@
+[
+  {
+    "id": "teach-1",
+    "name": "Dr. Kavita Rao",
+    "email": "kavita.rao@example.com",
+    "phone": "9000011111",
+    "department": "Computer Science",
+    "subjects": [
+      "Data Structures",
+      "Algorithms"
+    ],
+    "experience": "9 years",
+    "profile": "Senior faculty for core computer science subjects.",
+    "createdAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "id": "6984285f-0f82-4932-ac6e-e3bb5224fdb0",
+    "name": "surya",
+    "email": "suryaeswaran7@gmail.com",
+    "phone": "9080552977",
+    "department": "ai&ds",
+    "subjects": [
+      "physics"
+    ],
+    "experience": "25 years",
+    "profile": "jlasd",
+    "createdAt": "2026-05-27T05:33:25.553Z"
+  }
+]
